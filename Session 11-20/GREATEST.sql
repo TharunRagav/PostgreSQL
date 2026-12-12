@@ -1,0 +1,5 @@
+SELECT GREATEST(40,20,60);
+-- 60
+
+SELECT shop_id, GREATEST(price,500)
+FROM purchase

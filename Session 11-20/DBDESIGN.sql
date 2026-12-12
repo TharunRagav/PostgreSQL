@@ -1,0 +1,12 @@
+CREATE TABLE payment(
+    id SERIAL PRIMARY KEY,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+    customer VARCHAR(30) NOT NULL,
+    amount INT,
+    phone VARCHAR(25),
+    email VARCHAR(50),
+    status VARCHAR(15),
+    CHECK (COALESCE(phone,email)IS NOT NULL)
+    CHECK (amount>0)
+);

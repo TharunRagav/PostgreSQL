@@ -1,0 +1,16 @@
+ALTER TABLE purchase
+ALTER COLUMN price
+SET NOT NULL;
+
+
+ALTER TABLE purchase
+ALTER COLUMN price
+SET DEFAULT 999;
+
+
+ALTER TABLE purchase
+ADD CHECK(price>0);
+
+
+ALTER TABLE shop
+ADD UNIQUE (name);
