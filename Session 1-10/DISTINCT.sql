@@ -1,0 +1,3 @@
+SELECT DISTINCT shop_id
+FROM purchase
+-- REMOVES DUPLICATES

@@ -1,0 +1,24 @@
+(SELECT *
+SELECT name, type
+FROM shop
+ORDER BY name
+LIMIT 3
+)
+UNION ALL
+(SELECT name, type
+FROM shop
+ORDER BY name
+OFFSET 2);
+-- UNION DUPLICATES TOO WHILE UNION DON'T
+
+(SELECT *
+SELECT name, type
+FROM shop
+ORDER BY name
+LIMIT 3
+)
+UNION
+(SELECT name, type
+FROM shop
+ORDER BY name
+OFFSET 2);
