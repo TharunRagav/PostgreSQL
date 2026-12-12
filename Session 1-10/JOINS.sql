@@ -17,3 +17,8 @@ SELECT s.location, c.c_type
 FROM shop s
 FULL JOIN customer c ON c.c_type = s.type
 -- FULL JOIN
+
+SELECT s.location, c.c_type
+FROM shop s
+JOIN customer c ON c.c_type = s.type
+WHERE s.type = 'Food'
